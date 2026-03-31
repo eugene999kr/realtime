@@ -1,0 +1,13 @@
+unmanaged implementation in class ybp_i_root unique;
+
+define behavior for yi_root //alias <alias_name>
+//late numbering
+lock master
+//authorization master
+//etag <field_name>
+{
+  create;
+//  update;
+//  delete;
+action UpdateCostingVariant parameter yA_Actual_cost_var result [1] $self;
+}
